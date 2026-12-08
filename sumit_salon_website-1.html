@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sumit Salon, Men's Salon — Amarpatan, Rampur Road. बाल कटिंग, शेविंग, हेयर स्टाइल और ग्रूमिंग सेवाएँ।">
+  <title>Sumit Salon | Men's Salon</title>
+  <style>
+    :root{--gold:#d8ad55;--dark:#111;--panel:#1b1b1b;--cream:#f7f2e8}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,"Noto Sans Devanagari",sans-serif;background:#101010;color:var(--cream);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .topbar{display:flex;justify-content:space-between;align-items:center;padding:18px 7%;background:#090909;border-bottom:1px solid #302719;position:sticky;top:0;z-index:5}
+    .brand{font-size:1.35rem;font-weight:800;color:var(--gold);letter-spacing:.5px}
+    nav{display:flex;gap:22px;font-size:.95rem}
+    nav a:hover{color:var(--gold)}
+    .hero{min-height:570px;padding:90px 7%;display:flex;align-items:center;background:linear-gradient(90deg,rgba(0,0,0,.94),rgba(0,0,0,.62)),radial-gradient(ellipse at 80% 40%,#584323,#17120b 48%,#080808);border-bottom:1px solid #3a2d19}
+    .hero-content{max-width:720px}
+    .tag{color:var(--gold);font-weight:700;letter-spacing:2px;text-transform:uppercase}
+    h1{font-size:clamp(2.6rem,7vw,5.4rem);line-height:1.08;margin:15px 0}
+    h1 span{color:var(--gold)}
+    .hero p{font-size:1.15rem;color:#ddd;max-width:600px}
+    .btn{display:inline-block;padding:13px 22px;border-radius:6px;font-weight:700;margin:12px 10px 0 0;transition:.2s}
+    .primary{background:var(--gold);color:#17120b}.primary:hover{background:#f0ca77}
+    .outline{border:1px solid var(--gold);color:var(--gold)}.outline:hover{background:#2b2112}
+    section{padding:70px 7%}
+    .section-title{text-align:center;margin:0 0 12px;font-size:2.2rem}
+    .section-title span{color:var(--gold)}
+    .intro{text-align:center;color:#c8c2b7;max-width:650px;margin:0 auto 36px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--panel);border:1px solid #3a3021;border-radius:12px;padding:25px;text-align:center}
+    .icon{font-size:2rem}
+    .card h3{color:var(--gold);margin:10px 0 6px}
+    .card p{color:#c9c3b8;margin:0}
+    .about{background:#17130d}
+    .about-box{max-width:850px;margin:auto;text-align:center}
+    .about-box p{color:#d3ccbf;font-size:1.08rem}
+    .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+    .contact-item{background:var(--panel);padding:22px;border-radius:10px;border:1px solid #3a3021;text-align:center}
+    .contact-item strong{display:block;color:var(--gold);font-size:1.1rem;margin-bottom:6px}
+    .cta{text-align:center;background:linear-gradient(135deg,#241b0d,#111)}
+    footer{text-align:center;padding:22px;color:#aaa;background:#080808;border-top:1px solid #302719}
+    .small{font-size:.9rem;color:#aaa}
+    @media(max-width:760px){.topbar{padding:14px 5%;flex-direction:column;gap:10px}nav{gap:13px;flex-wrap:wrap;justify-content:center;font-size:.88rem}.hero{padding:75px 6%;min-height:500px}.cards,.contact-grid{grid-template-columns:1fr}section{padding:55px 6%}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home">✂ SUMIT SALON</a>
+    <nav aria-label="मुख्य मेन्यू">
+      <a href="#home">होम</a><a href="#services">हमारी सेवाएँ</a><a href="#about">हमारे बारे में</a><a href="#contact">संपर्क</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="tag">Men's Grooming • Amarpatan</div>
+        <h1>आपका स्टाइल,<br><span>हमारी पहचान।</span></h1>
+        <p>Sumit Salon में आपका स्वागत है। शानदार हेयरकट, साफ-सुथरी शेविंग और आपकी पसंद के अनुसार बेहतरीन ग्रूमिंग सेवा।</p>
+        <a class="btn primary" href="https://wa.me/918719982457?text=Namaste%20Sumit%20Salon%2C%20mujhe%20appointment%20book%20karni%20hai." target="_blank" rel="noopener">WhatsApp पर बुकिंग करें</a>
+        <a class="btn outline" href="#services">सेवाएँ देखें</a>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2 class="section-title">हमारी <span>सेवाएँ</span></h2>
+      <p class="intro">आपकी पसंद और स्टाइल के अनुसार पुरुषों के लिए सैलून सेवाएँ। कीमत और उपलब्ध समय जानने के लिए WhatsApp पर संपर्क करें।</p>
+      <div class="cards">
+        <article class="card"><div class="icon">✂️</div><h3>हेयर कटिंग</h3><p>आपकी पसंद के अनुसार क्लासिक और मॉडर्न हेयरकट।</p></article>
+        <article class="card"><div class="icon">🪒</div><h3>शेविंग</h3><p>साफ-सुथरी शेविंग और दाढ़ी की ग्रूमिंग।</p></article>
+        <article class="card"><div class="icon">💈</div><h3>हेयर स्टाइल</h3><p>आपके लुक के लिए स्टाइलिंग और फिनिशिंग।</p></article>
+        <article class="card"><div class="icon">🧖</div><h3>फेस क्लीनअप</h3><p>चेहरे की देखभाल के लिए क्लीनअप सेवा।</p></article>
+        <article class="card"><div class="icon">🧴</div><h3>हेयर स्पा</h3><p>बालों की देखभाल के लिए हेयर स्पा।</p></article>
+        <article class="card"><div class="icon">✨</div><h3>दाढ़ी सेटिंग</h3><p>आपके चेहरे के अनुसार दाढ़ी की शेप और सेटिंग।</p></article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-box">
+        <h2 class="section-title">हमारे <span>बारे में</span></h2>
+        <p><strong>Sumit Salon</strong> अमरपाटन में पुरुषों की ग्रूमिंग के लिए आपका अपना सैलून है। हमारा उद्देश्य आपको अच्छा अनुभव और आपकी पसंद के अनुसार स्टाइल देना है।</p>
+        <p class="small">संचालक: Sumit Sen</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">हमसे <span>संपर्क करें</span></h2>
+      <p class="intro">अपॉइंटमेंट, सेवा और कीमत से जुड़ी जानकारी के लिए संपर्क करें।</p>
+      <div class="contact-grid">
+        <div class="contact-item"><strong>📍 पता</strong>अमरपाटन, रामपुर रोड</div>
+        <div class="contact-item"><strong>📱 WhatsApp</strong><a href="https://wa.me/918719982457" target="_blank" rel="noopener">8719982457</a></div>
+        <div class="contact-item"><strong>📷 Instagram</strong><a href="https://www.instagram.com/ll_sumit9411_ll?avpt=cnFnZG84a2V1bWph" target="_blank" rel="noopener">हमारा Instagram देखें</a></div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2 class="section-title">नया लुक पाना चाहते हैं?</h2>
+      <p class="intro">आज ही Sumit Salon से WhatsApp पर संपर्क करें।</p>
+      <a class="btn primary" href="https://wa.me/918719982457?text=Namaste%20Sumit%20Salon%2C%20mujhe%20appointment%20book%20karni%20hai." target="_blank" rel="noopener">अपॉइंटमेंट बुक करें</a>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Sumit Salon • संचालक: Sumit Sen<br>
+    <span class="small">अमरपाटन, रामपुर रोड</span>
+  </footer>
+</body>
+</html>
